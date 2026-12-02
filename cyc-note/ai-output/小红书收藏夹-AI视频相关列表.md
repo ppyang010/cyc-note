@@ -1,0 +1,145 @@
+---
+title: 小红书收藏夹 · AI 视频相关列表
+date: 2026-12-02
+tags:
+  - 小红书
+  - 收藏夹
+  - AI视频
+  - AIGC
+  - 短视频
+  - ai-output
+aliases:
+  - 小红书AI视频收藏
+summary_model: codex/gpt-6.1-terra
+scanned_recent_count: 300
+historical_list_count: 752
+confirmed_or_relevant_count: 37
+supporting_count: 2
+pending_count: 7
+---
+
+# 小红书收藏夹 · AI 视频相关列表
+
+> 更新日期：2026-12-02（Asia/Shanghai）
+>
+> 来源：[[小红书收藏夹-编程计算机相关列表|小红书收藏夹 · 编程/计算机相关列表]]、本次小红书收藏及历史采集窗口。
+>
+> 整理模型：`codex/gpt-6.1-terra`。每条保留作者与可点击的打开入口。
+
+## 目录
+
+- [[#怎么使用]]
+- [[#生成工具与模型]]（12）
+- [[#短剧、剪辑与制作流程]]（17）
+- [[#视频拆解与转写]]（4）
+- [[#案例与行业资讯]]（4）
+- [[#素材辅助（非AI专用）]]（2）
+- [[#待核实]]（7）
+- [[#范围与核对说明]]
+
+## 怎么使用
+
+- 想找生成工具和图生视频：从 [[#生成工具与模型]] 开始；产品图转 Live 动图也归在这里。
+- 想做知识视频、漫剧、口播或批量剪辑：查看 [[#短剧、剪辑与制作流程]]。
+- 想从已有视频提取文字、理解内容或准备素材：查看 [[#视频拆解与转写]] 和 [[#素材辅助（非AI专用）]]。
+- “笔记地址”保留平台返回的原始参数；“搜索打开”进入站内搜索，需按标题和作者核对。
+
+> [!note] 数量与证据
+> 与 AI 视频有直接关联的条目 **37** 条，另有非 AI 专用的素材辅助 **2** 条、待核实 **7** 条。依据标题、部分正文或标签筛选，不能把推广文案、费用和效果视作实测。
+
+## 生成工具与模型
+
+共 **12** 条。
+
+| 打开 | 标题 | 作者 | 线索与说明 |
+|---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af6ea2d000000002b010e2c?xsec_token=ABt6VLi_rl7oTKWZp78KXimX3B4idc3gtJ8Q9_wXGZijc=&xsec_source=pc_user) <!-- xhs-note-id:6af6ea2d000000002b010e2c --> | 不止课本变插画！4种数字人玩法一次讲清！ | 安十老师Answers | 可灵数字人与关键帧动画；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b03d96c000000002a0199e7?xsec_token=ABX87Nc8LMI9a21v5D6a8xfWmAR0U4a5UtLgtTDZSA5hQ=&xsec_source=pc_user) <!-- xhs-note-id:6b03d96c000000002a0199e7 --> | 0基础做图文带货｜一张随拍，还能做动图 | 琳轩吖 | 千问与 Wan：产品图转短片、视频超分；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b06890a0000000023011e3c?xsec_token=AB3TTB7RA12hJynn7vp66XOjlnetP-A8uF2000Pv_SQ2s=&xsec_source=pc_user) <!-- xhs-note-id:6b06890a0000000023011e3c --> | 实况图带货这条小而美赛道，真的可以试试 | 诺川啊 | AI 将商品图转成 Live 动图；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0693ee0000000018027361?xsec_token=AB3TTB7RA12hJynn7vp66XOhGMpI5CvlrPOdDlw40Qu5I=&xsec_source=pc_user) <!-- xhs-note-id:6b0693ee0000000018027361 --> | 1分钟学会 \| 如何用Al把商品图变实况图 | 洛辰AI狂想记 | AI 商品图转实况图；依据标题 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b094002000000002501c73e?xsec_token=ABuaCL0-07EryGo-39emgCK-zLz_SBU19QleQlJ9O8pTw=&xsec_source=pc_user) <!-- xhs-note-id:6b094002000000002501c73e --> | 不搭景不拍摄，也能用AI做产品live动图 | 宽宽AI设计 | AI 产品 Live 动图；依据标题 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b090d92000000002b0069e1?xsec_token=ABuaCL0-07EryGo-39emgCK_ItMjBKeTHCCOTuPXn85aQ=&xsec_source=pc_user) <!-- xhs-note-id:6b090d92000000002b0069e1 --> | 终于找到几乎零成本的AI视频生成渠道了 | 好久不见 | 视频生成渠道介绍；免费和不限次为帖文说法，需核实 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0017f9000000002b003c8e?xsec_token=AByr24cEHfZL5DcYoC0r6CkYvHKI9L7ss1Fcgp7f8h3iE=&xsec_source=pc_user) <!-- xhs-note-id:6b0017f9000000002b003c8e --> | 不学AE不写代码，3步做出硬核科普动画 | 浙大猫学长 | OiiOii Motion 科普动画与导出；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6affc5180000000022039e6e?xsec_token=AB_2RqkNRqdz33K_slwS4h3uEF4uBEMlmuGT5pDZsXYnI=&xsec_source=pc_user) <!-- xhs-note-id:6affc5180000000022039e6e --> | WorkBuddy+PixTV教程｜手作包拍出电商大片 | 心愿碎碎念 | WorkBuddy 接 PixTV，将商品图制作成展示视频；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af40a6f000000002c00ccee?xsec_token=ABiuipiJ6JZ1kbdbwjc5Wb3IBrEVcv9a5e48gbV1W9bO8=&xsec_source=pc_user) <!-- xhs-note-id:6af40a6f000000002c00ccee --> | 我的AI视频生成工具流 | 照海 | AI 视频生成工具流程；依据标题 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E5%BE%88%E5%A4%9A%E4%BA%BA%E9%83%BD%E5%9C%A8%E9%97%AE%E7%9A%84%E5%A6%82%E4%BD%95%E7%94%A8%E8%B6%85%E4%BD%8E%E6%88%90%E6%9C%AC%E7%94%9F%E6%88%90%E8%A7%86%E9%A2%91&source=web_search_result_notes) <!-- xhs-note-id:6ae8921f000000003602e436 --> | 很多人都在问的如何用超低成本生成视频 | 403-error | 低成本视频生成；具体渠道以原帖为准 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E7%94%9F%E8%A7%86%E9%A2%91%E7%A5%9E%E5%99%A8%EF%BC%81&source=web_search_result_notes) <!-- xhs-note-id:6adadb88000000003101fd53 --> | 生视频神器！ | D. | AI 视频与漫剧选题脚本指令；历史正文 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E6%AC%BE%E8%83%BD%E5%86%99%E4%BB%A3%E7%A0%81%E3%80%81%E7%94%9F%E5%9B%BE%E3%80%81%E7%94%9F%E8%A7%86%E9%A2%91%E7%9A%84CLI%E5%A4%AA%E5%AE%9E%E7%94%A8%E4%BA%86&source=web_search_result_notes) <!-- xhs-note-id:6a8eac4800000000260061bd --> | 这款能写代码、生图、生视频的CLI太实用了 | 跟着阿亮学AI | 同时支持写代码、生图和生视频的 CLI；依据标题 |
+
+## 短剧、剪辑与制作流程
+
+共 **17** 条。
+
+| 打开 | 标题 | 作者 | 线索与说明 |
+|---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0c1a42000000002501fe9c?xsec_token=ABbpbhyfRJwN2nZgaXDIA_1tLUuRrYCf4bsRj69AYGCVM=&xsec_source=pc_user) <!-- xhs-note-id:6b0c1a42000000002501fe9c --> | 不用手剪：4 个 AI Skill 让我年更 300 期 | oil欧呦 | AI Skill 辅助视频剪辑；正文仅有标签，细节在视频 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b029edd000000002b01922c?xsec_token=ABIuzZmnD1ijWddZtUUYUN4wRvnMFSn-W4yD4CVGPo8L0=&xsec_source=pc_user) <!-- xhs-note-id:6b029edd000000002b01922c --> | 10分钟快速做爆火Vibe知识视频 | 橘程是个小富婆 | Qwen 制作知识动效视频；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0e6460000000002703f1e8?xsec_token=ABoJ0lVRQnKqktpwlagsuSP8TRZdw1BqkgReH2pwCHm8s=&xsec_source=pc_user) <!-- xhs-note-id:6b0e6460000000002703f1e8 --> | 用AI做自媒体茶语视频，真的成功了！ | 不想早起呀 | AI 茶语视频及漫剪；正文标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0bf6000000000009020841?xsec_token=AB5p1RFu4EDWnkRmyqxkxNGAhFqxY9EW6OVrMX3Rqb-po=&xsec_source=pc_user) <!-- xhs-note-id:6b0bf6000000000009020841 --> | 如何只用剪辑软件做Code2Video视频丨符教程 | 啤酒的种草AI | Code2Video 剪辑教程；正文标签涉及 AI |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b055278000000002b03bbcc?xsec_token=ABZLEJOKNCsAIOzinzSksm2wQGuHAVwD2CP1IMpO_63rc=&xsec_source=pc_user) <!-- xhs-note-id:6b055278000000002b03bbcc --> | AI做儿童动画，一个人值得试吗？ | 智能程序员 | 儿童动画的脚本、生成与剪辑流程；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af168a4000000003301b762?xsec_token=AB1n1iRAVLyuxb8hbI7t-Zgnr2ghnV3W0i8SOVwOIJofM=&xsec_source=pc_user) <!-- xhs-note-id:6af168a4000000003301b762 --> | Vlog｜用AI三步搞定中式巨物短片（附教程） | 是小刘呀 | 参考视频反推描述并生成国风短片；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b08501f0000000025009d67?xsec_token=ABnRyNydg3GsqWAXosTuxTVqs7bTspEvGcH_3QLg_zSgg=&xsec_source=pc_user) <!-- xhs-note-id:6b08501f0000000025009d67 --> | 短剧带货，我跑通了 | 笨驴Ai增长 | AI 漫剧带货；正文仅有标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b00b59b000000002a01a0b5?xsec_token=AByr24cEHfZL5DcYoC0r6CkV_oBW45i87VeqIzIDTUg10=&xsec_source=pc_user) <!-- xhs-note-id:6b00b59b000000002a01a0b5 --> | AI萌宠赛道教程合集AI萌宠赛道教程汇总版 | 布布和拉拉 | AI 萌宠短片、剧情与工作流合集；正文说明 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8codex%E5%A4%8D%E5%88%BBai%E8%A7%86%E9%A2%91%E7%A8%B3%E5%AE%9A%E6%89%B9%E9%87%8F&source=web_search_result_notes) <!-- xhs-note-id:6af28635000000002b037476 --> | 用codex复刻ai视频稳定批量 | 建泉-Ai带货视频实战 | Codex 复刻和批量处理 AI 视频；依据标题 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8minimaxh3%E5%81%9A%E4%B8%80%E9%83%A860%E9%9B%86%E7%9A%84%E5%89%A7%EF%BC%8C%203%E5%B0%8F%E6%97%B6%E5%AE%8C%E6%88%90&source=web_search_result_notes) <!-- xhs-note-id:6ae14e4000000000350224e6 --> | 用minimaxh3做一部60集的剧， 3小时完成 | 剧影工坊AIGC(漫剧剧情种草H3视频生成） | MiniMax H3 短剧案例；时长与效果为作者说法 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E7%BB%BC%E8%89%BA%E6%84%9FAi%E5%88%B6%E4%BD%9C%E5%85%A8%E6%B5%81%E7%A8%8B%7C%E5%92%8CAi%E8%81%8A%E6%88%90%E9%97%BA%E8%9C%9C%E7%9A%84%E7%A7%98%E5%AF%86&source=web_search_result_notes) <!-- xhs-note-id:6a9fae03000000002502ca52 --> | 综艺感Ai制作全流程\|和Ai聊成闺蜜的秘密 | 阿猪不是猪 | 综艺感 AI 内容制作流程；依据标题 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E5%89%AA%E8%A7%86%E9%A2%91%E3%80%81%E8%B0%83%E5%B7%A5%E5%85%B7%EF%BC%8C%E8%BF%99%E4%BF%A9%E6%88%91%E4%BB%AC%E5%8C%85%E4%BA%86%F0%9F%93%A3&source=web_search_result_notes) <!-- xhs-note-id:6adf9187000000002802e3fb --> | 剪视频、调工具，这俩我们包了📣 | 炎煌纪元科技 | 模板化 AI 视频剪辑与批量制作；历史正文，属推广介绍 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E6%81%90%E6%80%96%E7%9A%84%E5%B8%A6%E8%B4%A7%E8%A7%86%E9%A2%91%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE&source=web_search_result_notes) <!-- xhs-note-id:6addabf5000000003102db48 --> | 恐怖的带货视频开源项目 | Ed 聊AI跨境 | Clipcat 带货视频项目；历史正文标签 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%F0%9F%8E%AC%E5%81%9A%E7%9F%AD%E8%A7%86%E9%A2%91%EF%BC%8C%E8%BF%99%204%20%E4%B8%AA%E5%BC%80%E6%BA%90%E5%BC%95%E6%93%8E%E5%B0%B1%E5%A4%9F%E4%BA%86&source=web_search_result_notes) <!-- xhs-note-id:6ad99a59000000002403c7a7 --> | 🎬做短视频，这 4 个开源引擎就够了 | AI赛道风向标 | AutoClip、short-video-factory、Pixelle-Video、huobao-drama；历史正文 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E5%8D%95%E9%9B%86%E6%92%AD%E6%94%BE%E4%B8%89%E5%8D%83%E4%B8%87%EF%BC%8C%E5%89%AF%E4%B8%9A%E7%94%A8OiiOii%E5%81%9AtoB%E7%A7%91%E6%99%AE%E8%A7%86%E9%A2%91&source=web_search_result_notes) <!-- xhs-note-id:6aa8c282000000000d02498c --> | 单集播放三千万，副业用OiiOii做toB科普视频 | 甜菜火烧 | OiiOii 科普视频案例；依据标题 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E6%9C%80%E8%BF%91%E9%9D%9E%E5%B8%B8%E7%81%AB%E7%9A%84AI%E9%A1%B9%E7%9B%AE%3A%E5%AE%8C%E7%BE%8E%E5%A4%8D%E5%88%BB%E7%88%86%E6%AC%BE%E8%A7%86%E9%A2%91%EF%BC%81&source=web_search_result_notes) <!-- xhs-note-id:6aae178e000000002b013847 --> | 最近非常火的AI项目:完美复刻爆款视频！ | Jason | AI 复刻爆款视频项目；依据标题 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E7%9F%AD%E8%A7%86%E9%A2%91%E7%88%86%E6%AC%BE%E5%8F%A3%E6%92%AD%E6%99%BA%E8%83%BD%E4%BD%93%E2%80%9C%E5%8F%A3%E6%92%AD%E4%BE%A0%E2%80%9D%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E5%95%A6%EF%BC%81%EF%BC%81%EF%BC%81&source=web_search_result_notes) | 短视频爆款口播智能体“口播侠”正式发布啦！！！ | 阿彬AI口播短视频 | 短视频口播智能体；依据标题 |
+
+## 视频拆解与转写
+
+共 **4** 条。
+
+| 打开 | 标题 | 作者 | 线索与说明 |
+|---|---|---|---|
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=rea-video%EF%BC%9A%E9%80%90%E9%95%9C%E9%80%86%E5%90%91%E4%BB%BB%E4%BD%95%E8%A7%86%E9%A2%91&source=web_search_result_notes) <!-- xhs-note-id:6aeb94af00000000030008a6 --> | rea-video：逐镜逆向任何视频 | Daily dose of AI | rea-video 逐镜逆向视频；依据标题 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E8%AE%AF%E9%A3%9E%E5%90%8C%E6%AC%BE%7CB%E7%AB%99%E8%A7%86%E9%A2%91%E8%BD%AC%E5%86%99%EF%BD%9C%E7%BD%91%E8%AF%BE%E8%87%AA%E5%AA%92%E4%BD%93%E5%A5%BD%E5%B7%A5%E5%85%B7&source=web_search_result_notes) <!-- xhs-note-id:6ae416760000000015004187 --> | 讯飞同款\|B站视频转写｜网课自媒体好工具 | 造AI产品的Peter | B 站视频转文字；非视频生成工具 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=B%E7%AB%99%E8%A7%86%E9%A2%91%E4%B8%80%E9%94%AE%E8%BD%AC%E6%96%87%E5%AD%97%E5%AD%98%E5%85%A5Obsidian%E7%9F%A5%E8%AF%86%E5%BA%93&source=web_search_result_notes) <!-- xhs-note-id:6a8fe0d80000000025019c18 --> | B站视频一键转文字存入Obsidian知识库 | 记忆订书机 | B 站视频转文字并存入 Obsidian；非视频生成工具 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E5%BC%80%E6%BA%90%E4%BB%93%E9%A2%89.Skill%EF%BC%8C%E4%BD%A0%E7%8E%B0%E5%9C%A8%E5%8F%AF%E4%BB%A5%E8%92%B8%E9%A6%8F%E4%BB%BB%E4%BD%95%E8%A7%86%E9%A2%91%EF%BC%81&source=web_search_result_notes) <!-- xhs-note-id:6a4403b7000000002200a0e9 --> | 开源仓颉.Skill，你现在可以蒸馏任何视频！ | 袋鼠帝 | 将视频内容蒸馏为 Skill；依据标题 |
+
+## 案例与行业资讯
+
+共 **4** 条。
+
+| 打开 | 标题 | 作者 | 线索与说明 |
+|---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b07f913000000002501c791?xsec_token=ABGdq7a0WTvsgpPYudwGX6EBhKd4BFXcwuOsRWEo_RfZk=&xsec_source=pc_user) <!-- xhs-note-id:6b07f913000000002501c791 --> | 浙江卫视官宣10部AI综艺 | 财研网AI | AI 综艺资讯；依据标题，节目情况待核实 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b040c7f000000002a00e223?xsec_token=ABb197kWY5EtNu1CvvMkhxUbIR-OlmVSdEPPzn6XbnT2U=&xsec_source=pc_user) <!-- xhs-note-id:6b040c7f000000002a00e223 --> | 看到最后才反应过来是AI带货视频！把产品无缝融入AI剧情里，粉丝越看越上头，转化 | AIGC清风 | AI 剧情带货成片案例；转化效果为作者说法 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6aff08d7000000002a01b456?xsec_token=AB_2RqkNRqdz33K_slwS4h3pjQLmc5TdbVmNEPC1SbRrU=&xsec_source=pc_user) <!-- xhs-note-id:6aff08d7000000002a01b456 --> | 感受一下 Gemini 4 纯代码做视频的效果 | 梭哈_AI | Gemini 纯代码做视频的效果展示；依据标题 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af50dcc000000001803bdd2?xsec_token=ABqCNi7drnxoyzdqd0zw3Xkyf9lFp62z0iRLW7wv1RzOY=&xsec_source=pc_user) <!-- xhs-note-id:6af50dcc000000001803bdd2 --> | 商品图的动效玩法 | AI工坊 | 商品图动效；依据标题、作者及历史分类 |
+
+## 素材辅助（非AI专用）
+
+共 **2** 条。
+
+| 打开 | 标题 | 作者 | 线索与说明 |
+|---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6afe60cb000000002903cd3a?xsec_token=AB-heszSCV2kXvIUuuWua9asVXElUv8P-RvloaB4yD6go=&xsec_source=pc_user) <!-- xhs-note-id:6afe60cb000000002903cd3a --> | 视频和图集一键提取小程序 | 一只小小熊 | 视频和图集素材提取小程序 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E6%AF%8F%E5%91%A8%E4%B8%80%E4%B8%AA%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE2%EF%BC%9A%E5%85%A8%E7%BD%91%E8%A7%86%E9%A2%91%E8%87%AA%E5%8A%A8%E4%B8%8B%E8%BD%BD%E6%95%99%E7%A8%8B&source=web_search_result_notes) <!-- xhs-note-id:6aec1cbd000000001e014ea2 --> | 每周一个开源项目2：全网视频自动下载教程 | VibeCoding重度依赖者 | 开源视频自动下载教程 |
+
+## 待核实
+
+共 **7** 条。
+
+| 打开 | 标题 | 作者 | 线索与说明 |
+|---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b00066c000000001603fd24?xsec_token=AByr24cEHfZL5DcYoC0r6CkQRdahGRIjBT-uUC4cgEATA=&xsec_source=pc_user) <!-- xhs-note-id:6b00066c000000001603fd24 --> | 0 基础 做图文带货｜副业省心小技巧 | 🍋柠檬养乐多 | 正文以 AI 图片为主，仅提到可制作 Live 动图 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b065835000000002b035a05?xsec_token=AB3TTB7RA12hJynn7vp66XOma5AS9u0Sli7DCAvVzTFAE=&xsec_source=pc_user) <!-- xhs-note-id:6b065835000000002b035a05 --> | 笔记动图带货❗如何高效率制作素材！ | 楠姐创业记录 | 动图素材制作，正文未说明是否使用 AI |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0004e60000000026026a51?xsec_token=AByr24cEHfZL5DcYoC0r6CkSfTa9e2e4NIjRqgxA4aLLk=&xsec_source=pc_user) <!-- xhs-note-id:6b0004e60000000026026a51 --> | 笔记动图带货🔥高效率制作真实感Live图 | 楠姐创业记录 | Live 动图制作，正文未说明是否使用 AI |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=how%20to%201%20%E5%88%86%E9%92%9F%E5%A4%8D%E5%88%BB%E6%95%B4%E6%9D%A1%E7%88%86%E6%AC%BE%EF%BC%9F%E8%BF%99%E6%8B%9B%E5%A4%AA%E7%8B%A0%E4%BA%86&source=web_search_result_notes) <!-- xhs-note-id:6aeda1ab000000000902dc62 --> | how to 1 分钟复刻整条爆款？这招太狠了 | Finch_AIGC | 复刻爆款内容；是否涉及 AI 视频尚需确认 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E7%9F%AD%E5%89%A7%E5%88%B6%E4%BD%9C%E6%9C%80%E9%AB%98%E7%9A%84%E5%B1%B1%E6%9D%A5%E4%BA%86%F0%9F%94%8A&source=web_search_result_notes) <!-- xhs-note-id:6ae30b78000000001c034c02 --> | 短剧制作最高的山来了🔊 | 爱分享的tao | 短剧制作；标题未说明使用何种 AI 工具 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E7%94%A8%E5%93%81%E5%81%9A%E6%88%90%E7%96%AF%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C%E7%89%88%E5%90%8E1%E6%9D%A1%E7%B4%A0%E6%9D%90%E6%97%A5%E5%9D%872k%2B%E5%8D%95&source=web_search_result_notes) <!-- xhs-note-id:6ae85d280000000032021ec4 --> | 日用品做成疯狂水世界版后1条素材日均2k+单 | AI新视觉 | 产品素材案例；标题未说明是否为 AI 视频 |
+| [搜索打开](https://www.xiaohongshu.com/search_result?keyword=Agent%E7%8E%A9%E5%87%BA%E8%8A%B1%EF%BC%81%E6%9E%B6%E6%9E%84%E5%9B%BE%E3%80%81%E8%A7%86%E9%A2%91&source=web_search_result_notes) <!-- xhs-note-id:6a9160b80000000007007778 --> | Agent玩出花！架构图、视频 | 烧成灰灰灰 | 标题提到 Agent 与视频，具体用途待核实 |
+
+## 范围与核对说明
+
+- 本次查看最近 **300** 条收藏，并检查更新前的 **752** 条技术清单，以及 2026-10-30、11-05、11-11 和 11-26 的历史采集窗口标题。
+- 最近窗口与上次窗口已衔接；更早的全部收藏没有完整扫描，因此此专题并非全收藏的完整清单。
+- 本次共核对 **25** 条候选正文或标签，其中 **25** 条可读；历史部分另参考已保存的少量正文。
+- 没有逐一转写视频或识别全部配图；标有“正文仅有标签”或“待核实”的条目，请打开后自行确认内容。
+- 帖文可能介绍收费工具、推广渠道或未经验证的效果；工具可用性和费用以原服务为准。
+- 收藏链接会随平台状态变化；打开失败时，按标题与作者使用站内搜索。
