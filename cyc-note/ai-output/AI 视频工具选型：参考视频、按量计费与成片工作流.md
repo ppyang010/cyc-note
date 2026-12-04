@@ -32,6 +32,36 @@ tags:
 - **从课文或故事做成多镜头视频**。优先看 **infinite-creation** 的章节、分镜审查与导出。更喜欢用 Codex 指挥 Agent 并用看板追踪任务与成本时，看 **OpenMontage**。
 - **分析旧视频的动作、镜头和字幕**。用 **claude-video** 提取带时间戳的素材分析，再交给生成或剪辑工具。
 
+## BeefTV 主体替换多少钱
+
+**模板使用 Seedance 2.0 Fast，费用由实际选中的模型渠道结算。** 源码明确识别 BeefAPI 的 `seedance-2.0-fast` 和火山方舟的 `doubao-seedance-2-0-fast-*`，也识别 `dreamina-seedance-2-0-fast-*` 这类模型 ID。其他渠道需声明多模态参考、视频和图片输入、分辨率与时长能力。BeefAPI 虽然提供 H3、可灵、万相和 Seedance 2.5，但这些属于整个平台的模型目录，当前主体替换实现还显式排除了 Seedance 2.5。 [模板兼容源码](https://github.com/glanderness/BeefTV/blob/main/backend/internal/canvasworkflow/replacement.go) · [BeefAPI 视频模型](https://docs.beeftv.cn/docs/api/videos)
+
+| 渠道 | 怎么付 | 这条片子大概多少钱 |
+| --- | --- | --- |
+| **BeefAPI** | 桌面端账号钱包预充值，官方文档列出微信、支付宝和国际银行卡。任务按预估上限预扣，成功按实际用量结算，失败自动退回预扣。 | **账号实际报价未核实**。匿名价格接口没有返回 `seedance-2.0-fast` 的报价行，仓库中的测试价格不能当成钱包价格。选中模型并填入视频后，看桌面费用预估，或用账号授权调用 `/v1/pricing/estimate`。 [账号钱包](https://docs.beeftv.cn/docs/backend/desktop-account) · [预估接口](https://docs.beeftv.cn/docs/api/reference/estimate-pricing) · [结算](https://docs.beeftv.cn/docs/api/videos) |
+| **自有火山方舟 API** | 在 BeefTV 选兼容的方舟渠道，使用自己的账号 Key，由方舟按量结算。含视频输入的 Seedance 2.0 Fast，480p/720p 官方单价 **¥22／百万 Token**（无视频输入为 ¥37）。 | 按 720p、1280×720、24 fps、单片段估算。**4 秒输入 + 4 秒输出约 ¥3.80**，**8 秒输入 + 8 秒输出约 ¥7.60**。模板分段或补帧、方舟最低用量规则和实际用量可能改变金额。 [火山方舟定价](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) |
+
+## 各工具支持的模型、付费和自带 API
+
+这张表记录与本次视频需求相关的模型和渠道。自带 API 分两种：用自己的平台账号 Key，或者接自己的网关地址和协议。接入前还要核对视频参考和本地上传是否在该渠道开放。
+
+| 工具 | 相关模型 | 怎么付费 | 自带 API 能力 |
+| --- | --- | --- | --- |
+| **BeefTV** | BeefAPI 有 Seedance 2.5、2.0、2.0 Fast、2.0 Mini、MiniMax H3/H3 BeefTV、可灵 v3、万相 3.0。主体替换模板优先用 2.0 Fast。 | 桌面软件和模型费用分开。BeefAPI 预充值按量结算，方舟等外部渠道由各自账号结算。此次确证的单价和估算见上节。 | **支持自有 Key 和兼容渠道**，可配置 Base URL 与协议。对主体替换还需校验模型能力和素材上传。 [功能](https://docs.beeftv.cn/docs/overview/features) · [视频模型](https://docs.beeftv.cn/docs/api/videos) |
+| **ComfyUI Desktop** | 示例有 Seedance 2.x、可灵、Vidu、HappyHorse 等合作节点，也能跑 Wan、LTX 等本地工作流。 | 本地推理使用自己的硬件。合作节点用 Comfy Credits。Seedance 2.0 Fast 含视频输入 **0.996 积分／千 Token**，720p 输入输出各 4 秒约 **172.1 积分**，各 8 秒约 **344.2 积分**，未计最低用量调整。 | 官方合作节点按 Comfy 账户结算。用自己的厂商 Key，需要该厂商或第三方的专用节点，或自行接 HTTP。 [合作节点](https://docs.comfy.org/tutorials/partner-nodes/overview) · [官方定价](https://docs.comfy.org/tutorials/partner-nodes/pricing) · [Muapi 节点示例](https://muapi.ai/docs/comfyui) |
+| **fal Playground** | 可灵 2.6/3.0 Motion Control，以及其他视频模型。 | fal 按量。可灵 v2.6 Standard **US$0.07／输出秒**，V3 Standard **US$0.126／秒**，V3 Pro **US$0.168／秒**。 | API 用自己的 **fal Key**，Playground 使用 fal 账号。 [官方价格](https://fal.ai/kling-motion-control) |
+| **Open Generative AI** | 云端走 Muapi 的可灵、Veo、Seedance、Wan、海螺等，桌面可接本地或远端 Wan2GP。 | Muapi 官方是 Stripe 预充 Credits、按次扣除、API 无月费，积分不失效。视频价格随模型、时长、清晰度变动，精确金额看模型页或 `estimate-cost`。 | **支持自己的 Muapi Key**。桌面可配置 Wan2GP，任意其他视频网关的直接接入未确认。 [仓库](https://github.com/Anil-matcha/Open-Generative-AI) · [Muapi 计价](https://muapi.ai/docs/pricing) |
+| **Open Storyboard Canvas** | 已核对 H3/H3 Max、海螺 2.3/02、Seedance 预设，也有自定义渠道。 | 用所配上游账号或中转渠道的价格。此次 Packy 渠道的真实扣费未查询。 | **支持自带 Key、自定义渠道**。v0.2.2 的 H3 本地参考视频入口有限。 [模型预设](https://github.com/ganbo-gab/open-storyboard-canvas/blob/v0.2.2/src/features/channels/presets/videoModels.ts) |
+| **infinite-creation** | RunningHub 随附 MiniMax H3 视频工作流，也可自接 ComfyUI 工作流。 | 非商业使用的软件许可免费，实际费用看本机算力或 RunningHub 工作流，模板单镜价格和账号门槛未核实。 | **支持自己的 RunningHub Key、ComfyUI 服务和文本模型服务配置**。 [配置示例](https://github.com/SwotAtmk/infinite-creation/blob/main/config.example.json) · [RunningHub API](https://www.runninghub.cn/runninghub-api-doc-cn/) |
+| **OpenMontage** | 官方示例用 fal 的 Kling v3 做视频片段，另有旁白、素材和渲染工具。 | 各提供方分别结算。仓库给出的 US$1.33 是 60 秒样片成本，不作为统一单价。 | **支持自有 fal Key 等服务凭据**，其他供应商看生产管线所用适配器。 [项目和样片](https://github.com/calesthio/OpenMontage) |
+| **claude-video（Watch）** | 使用 Codex、Claude、Gemini 等分析视频，可用本地 WhisperX 转录。 | 本地 WhisperX 不收转录 API 费用，Agent 和云端分析用量按对应服务结算。视频生成无适用报价。 | 可用自己的 Agent 登录和受支持的分析后端，Gemini 文件分析与本地转录是不同路线。 [仓库](https://github.com/bradautomates/claude-video) |
+| **阿里云百炼 CLI** | 万相 2.7 视频编辑、万相 2.6/2.7 参考生视频、万相 3.0 等。 | 北京区万相 2.7 视频编辑 720p **¥0.60／秒**，输入输出均计费。万相 2.6 R2V Flash 另有更低单价，具体模式见价格表。 | **自己的百炼 Key**，可从命令行传本地文件。 [CLI](https://help.aliyun.com/zh/model-studio/cli/video) · [计费](https://help.aliyun.com/zh/model-studio/model-pricing) |
+| **火山方舟** | Seedance 2.0、Fast、Mini，定价表也列 Seedance 2.5 系列。 | Seedance 2.0 / Fast / Mini 含视频输入的 480p/720p 档分别为 **¥28／¥22／¥14 每百万 Token**。官方说明成功出片计费。 | **自己的方舟 Key**，可给兼容的 BeefTV 或其他客户端使用。 [官方定价](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) |
+| **MiniMax 官方 API** | H3、H3 Max、Highspeed、Lite 等，地区模型清单有差异。 | 官方 H3 文档把 API 指向按量购买。这里没有核实官方现行单次价格，第三方渠道与官方账单分开。 | **自己的 MiniMax Key**，可在支持 V2 协议的工具接入。 [国内 API](https://platform.minimax.cn/docs/api-reference/video-generation-v2-create) · [官方价格](https://platform.minimax.io/docs/pricing/overview#models/video) |
+| **Runway Dev** | 例：Gen-4.5、Gen-4 Turbo、Act-Two、Veo 系列。参考能力随端点变化。 | 开发者积分 **US$0.01／积分**。Gen-4.5 12 积分／秒，Gen-4 Turbo 5 积分／秒，即 **US$0.12／秒** 和 **US$0.05／秒**。 | **自己的 Runway API Key**，支持官方临时上传。 [官方定价](https://docs.dev.runwayml.com/guides/pricing/) · [上传](https://docs.dev.runwayml.com/assets/uploads/) |
+| **Agnes AI** | 公开目录含 `agnes-video-v2.0`、`agnes-image-2.1-flash`、`agnes-2.5-flash` 等。 | 官方 GitHub 快照列 Token Plan Starter / Plus / Pro 为 **US$4／10／50**，有视频配额。现行订阅周期、是否提供独立按量价及最新额度需看控制台。 | **自己的 Agnes API Key**。文本接口兼容 OpenAI，视频需客户端实现 Agnes 提交和轮询协议。 [模型、额度和价格快照](https://github.com/AgnesAI-Labs/AgnesAI-Models/blob/main/MODEL_CATALOG.md) |
+| **Cloudflare Worker + KV、Clash** | 先前用于提供素材链接，现已停用。 | 当时使用 Workers/KV 免费额度，未开通 R2。二者不产生模型调用费用。 | Worker 的上传密钥与模型 API Key 各自独立，Clash 负责转发。 [KV 限制](https://developers.cloudflare.com/kv/platform/limits/) |
+
 ## 可视化创作工具
 
 | 工具 | 适用场景 | 素材与费用 |
