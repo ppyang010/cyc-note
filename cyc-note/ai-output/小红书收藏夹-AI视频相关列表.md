@@ -1,6 +1,6 @@
 ---
 title: 小红书收藏夹 · AI 视频相关列表
-date: 2026-12-02
+date: 2026-12-05
 tags:
   - 小红书
   - 收藏夹
@@ -12,15 +12,15 @@ aliases:
   - 小红书AI视频收藏
 summary_model: codex/gpt-6.1-terra
 scanned_recent_count: 300
-historical_list_count: 752
-confirmed_or_relevant_count: 37
+historical_list_count: 831
+confirmed_or_relevant_count: 63
 supporting_count: 2
-pending_count: 7
+pending_count: 8
 ---
 
 # 小红书收藏夹 · AI 视频相关列表
 
-> 更新日期：2026-12-02（Asia/Shanghai）
+> 更新日期：2026-12-05（Asia/Shanghai）
 >
 > 来源：[[小红书收藏夹-编程计算机相关列表|小红书收藏夹 · 编程/计算机相关列表]]、本次小红书收藏及历史采集窗口。
 >
@@ -29,12 +29,12 @@ pending_count: 7
 ## 目录
 
 - [[#怎么使用]]
-- [[#生成工具与模型]]（12）
-- [[#短剧、剪辑与制作流程]]（17）
+- [[#生成工具与模型]]（17）
+- [[#短剧、剪辑与制作流程]]（37）
 - [[#视频拆解与转写]]（4）
-- [[#案例与行业资讯]]（4）
+- [[#案例与行业资讯]]（5）
 - [[#素材辅助（非AI专用）]]（2）
-- [[#待核实]]（7）
+- [[#待核实]]（8）
 - [[#范围与核对说明]]
 
 ## 怎么使用
@@ -45,14 +45,19 @@ pending_count: 7
 - “笔记地址”保留平台返回的原始参数；“搜索打开”进入站内搜索，需按标题和作者核对。
 
 > [!note] 数量与证据
-> 与 AI 视频有直接关联的条目 **37** 条，另有非 AI 专用的素材辅助 **2** 条、待核实 **7** 条。依据标题、部分正文或标签筛选，不能把推广文案、费用和效果视作实测。
+> 与 AI 视频有直接关联的条目 **63** 条，另有非 AI 专用的素材辅助 **2** 条、待核实 **8** 条。依据标题、部分正文或标签筛选，不能把推广文案、费用和效果视作实测。
 
 ## 生成工具与模型
 
-共 **12** 条。
+共 **17** 条。
 
 | 打开 | 标题 | 作者 | 线索与说明 |
 |---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b13c0bd000000000c00fa7a?xsec_token=ABAywLBVQazcAGhNf9iWnHpWYkTrZFBQqVE8UiRtc3-gs=&xsec_source=pc_user) <!-- xhs-note-id:6b13c0bd000000000c00fa7a --> | 平价AI视频生成网站分享 | 甜甜圈10 | 在线文生视频、图生视频工具；价格为作者说法，需核实 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b104a97000000002003579f?xsec_token=ABxbBQjKaVbdI2Iv5mKFzQlr8UpPu-KNRLuut7pUlOTaw=&xsec_source=pc_user) <!-- xhs-note-id:6b104a97000000002003579f --> | LibTV桌面端—AI影视工作者的杀手级应用 | LibTV | LibTV 桌面端 AI 影视创作与剪辑；正文为产品介绍 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b094f10000000002b013c51?xsec_token=ABuaCL0-07EryGo-39emgCK8KpnvBM4URuGt-FpaTDWUY=&xsec_source=pc_user) <!-- xhs-note-id:6b094f10000000002b013c51 --> | 原来一张随手拍原图也能批量出实况素材！！ | 19🐰 | 静态商品图生成 Live 动图；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0ebbaa000000003200ef23?xsec_token=ABoJ0lVRQnKqktpwlagsuSP1xeiNcE5gbR_Tc3ICMVX80=&xsec_source=pc_user) <!-- xhs-note-id:6b0ebbaa000000003200ef23 --> | 不会布景也能做 live 动图带货！3 步教会你 | Serena 木瓜 | AI 商品图转 Live 动图；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6a9add420000000026019e9f?xsec_token=ABfMxFcukVNwkICLc25hSQ8ndOr2QH_ULYiysERiRCV0g=&xsec_source=pc_user) <!-- xhs-note-id:6a9add420000000026019e9f --> | Codex自动出片：10秒AI视频2毛 | 全能的XK同学 | Codex 接入 MiniMax H3 和云端生成；费用为案例口径，需核实 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af6ea2d000000002b010e2c?xsec_token=ABt6VLi_rl7oTKWZp78KXimX3B4idc3gtJ8Q9_wXGZijc=&xsec_source=pc_user) <!-- xhs-note-id:6af6ea2d000000002b010e2c --> | 不止课本变插画！4种数字人玩法一次讲清！ | 安十老师Answers | 可灵数字人与关键帧动画；正文说明 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b03d96c000000002a0199e7?xsec_token=ABX87Nc8LMI9a21v5D6a8xfWmAR0U4a5UtLgtTDZSA5hQ=&xsec_source=pc_user) <!-- xhs-note-id:6b03d96c000000002a0199e7 --> | 0基础做图文带货｜一张随拍，还能做动图 | 琳轩吖 | 千问与 Wan：产品图转短片、视频超分；正文说明 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b06890a0000000023011e3c?xsec_token=AB3TTB7RA12hJynn7vp66XOjlnetP-A8uF2000Pv_SQ2s=&xsec_source=pc_user) <!-- xhs-note-id:6b06890a0000000023011e3c --> | 实况图带货这条小而美赛道，真的可以试试 | 诺川啊 | AI 将商品图转成 Live 动图；正文说明 |
@@ -68,10 +73,30 @@ pending_count: 7
 
 ## 短剧、剪辑与制作流程
 
-共 **17** 条。
+共 **37** 条。
 
 | 打开 | 标题 | 作者 | 线索与说明 |
 |---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b13e53a0000000016008b77?xsec_token=ABAywLBVQazcAGhNf9iWnHpRiLnfgdPue741xlaI0ZYvw=&xsec_source=pc_user) <!-- xhs-note-id:6b13e53a0000000016008b77 --> | 如何用ai做服装带货视频\|附提示词 | 即用AI | AI 服装带货视频与提示词；正文仅有标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b12370d000000002503a59a?xsec_token=ABbn3KS33x7TutHEAm4viNZb-fNgkk8rMuEJ6RdrGxA5M=&xsec_source=pc_user) <!-- xhs-note-id:6b12370d000000002503a59a --> | 一天一个AI提示词🐱30秒做萌宠vlog | 小鸣AI速成宝典 | AI 分镜、猫咪照片生视频和拼接；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b1154a4000000001003c6d4?xsec_token=ABSWu3zWXuoL-Tt_iA6tRIRdz02cQXu_fetBONiNOLIiM=&xsec_source=pc_user) <!-- xhs-note-id:6b1154a4000000001003c6d4 --> | 用AI做宠物田园短剧，我把全流程拆成了4步 | 莫西利资料铺 | AI 宠物短剧角色、脚本和分镜流程；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b1265a8000000000902c055?xsec_token=ABbn3KS33x7TutHEAm4viNZa9vWQdD73C9zN6BS_D70ik=&xsec_source=pc_user) <!-- xhs-note-id:6b1265a8000000000902c055 --> | AI带货新手2天入门的落地流程｜小白直接照做 | 郭先森｜轻创复盘日常 | 商品图与人物素材生成 AI 带货视频；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b1038b2000000002003c557?xsec_token=ABxbBQjKaVbdI2Iv5mKFzQlm1NpSki4AQitZUKbJ2HPQ8=&xsec_source=pc_user) <!-- xhs-note-id:6b1038b2000000002003c557 --> | 不用养猫，用AI做治愈系宠物视频 | 一橙AI带货视频 | AI 宠物图生视频；正文仅有标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b125d980000000009017e82?xsec_token=ABbn3KS33x7TutHEAm4viNZciG4hJT50ELjNsWc_xQDXM=&xsec_source=pc_user) <!-- xhs-note-id:6b125d980000000009017e82 --> | 用ai做中老年茶语视频，全流程教程。 | 漫剪师AI创作 | AI 茶语视频和漫剪；正文仅有标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b111014000000000b005693?xsec_token=ABSWu3zWXuoL-Tt_iA6tRIRbxb0T5801WI0i_2jXLAu4I=&xsec_source=pc_user) <!-- xhs-note-id:6b111014000000000b005693 --> | 做AI女装一个月，才懂提示词有多关键！ | 芸芸ya | AI 女装图与穿搭视频提示词；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b1233c200000000130085d9?xsec_token=ABbn3KS33x7TutHEAm4viNZRZHXiv-iQvyATS_t8K6Bkc=&xsec_source=pc_user) <!-- xhs-note-id:6b1233c200000000130085d9 --> | Ai漫剧带货确实香！ | 哈哥 | AI 漫剧带货；可读正文仅重复标题 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0e348d000000003200c2d3?xsec_token=ABoJ0lVRQnKqktpwlagsuSP68vE2ZjGEuhP9x_T2_N2G8=&xsec_source=pc_user) <!-- xhs-note-id:6b0e348d000000003200c2d3 --> | 电商小白无实拍批量做宠物带货视频 | 梦野学姐 | AI 批量复刻宠物带货视频；正文和标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af74035000000002b03cf6e?xsec_token=AB9JMX0ZqdAtEYK6YO7GzJaXV54-rfJ6GRb1dNCPjgG0Q=&xsec_source=pc_user) <!-- xhs-note-id:6af74035000000002b03cf6e --> | AI变现案例｜AI猫演田园短剧 | AI智库sdq | AI 猫角色和田园短剧内容案例；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0fe0d100000000340131ba?xsec_token=ABt75BBFhJL2QB-WLRNf2Onov9Nlcq-Mitl4bFzdyQu6Q=&xsec_source=pc_user) <!-- xhs-note-id:6b0fe0d100000000340131ba --> | 🔥超真实的Ai美妆带货，3步上手！ | 小麦的AI搞钱日记 | AI 美妆带货和数字人；正文仅有标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b1056b40000000020036d88?xsec_token=ABxbBQjKaVbdI2Iv5mKFzQlheqDzGkBc0BAxgL4bcUkOA=&xsec_source=pc_user) <!-- xhs-note-id:6b1056b40000000020036d88 --> | 直接用！4种AI带货短剧脚本模版+设定丨教程 | 亭仔的设计碎碎念 | AI 带货短剧脚本模板和提示词；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0b2061000000001903736a?xsec_token=AB5p1RFu4EDWnkRmyqxkxNGOGGGrnnq1V0HjYKXBgC8ps=&xsec_source=pc_user) <!-- xhs-note-id:6b0b2061000000001903736a --> | Codex必装的6个做视频动画Skill | 小智玩 Ai | Codex 视频动画 Skill 清单；项目及热度为作者说法 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b11173500000000140218fd?xsec_token=ABSWu3zWXuoL-Tt_iA6tRIRZHljvaGn_2H0T4kzbdXJVc=&xsec_source=pc_user) <!-- xhs-note-id:6b11173500000000140218fd --> | Codex 做视频的 8 个 Skill 排行榜来了，第一名 73.2k 星断层 | 知白AI智能体 | Codex 视频剪辑 Skill 清单；正文和标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b094e03000000001c0322d9?xsec_token=ABuaCL0-07EryGo-39emgCK41i9Vj8Oo9qmAhM38X9zfY=&xsec_source=pc_user) <!-- xhs-note-id:6b094e03000000001c0322d9 --> | 下班后用ai做知识IP视频，实测10条不到1h！ | 阿侠就是财女命 | AI 知识视频工作流；制作时长为作者说法 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0f7a9f000000001f036d05?xsec_token=ABt75BBFhJL2QB-WLRNf2OnuGPHlL_zpqomTfmlANpbhs=&xsec_source=pc_user) <!-- xhs-note-id:6b0f7a9f000000001f036d05 --> | 零基础做AI萌宠 拆解最容易出单的几个方向 | 吃不饱 | AI 萌宠视频选题、分镜和剪辑流程；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af8274d000000001802bcf4?xsec_token=ABAZ52NfFo4XVx1iw24P7fnc2pwL1YYDLQVLVDhFa83qs=&xsec_source=pc_user) <!-- xhs-note-id:6af8274d000000001802bcf4 --> | 不用实拍，教你用AI做宠物带货视频 | 一橙AI带货视频 | AI 宠物带货视频；正文仅有标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0f9694000000001f01ca88?xsec_token=ABt75BBFhJL2QB-WLRNf2Ongpaxropwn3IDbLri7NubLE=&xsec_source=pc_user) <!-- xhs-note-id:6b0f9694000000001f01ca88 --> | 半工半读小博主💻分享不烧心的剪辑工作流 | 肥肥的香芹 | 纳米 Work 生成知识视频初稿并导出精剪；正文说明 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6af993c0000000001802d242?xsec_token=ABQIs8e_mtjWgXCwQZDAF11bb5SvwwHU9u-NkYFuZ8Urg=&xsec_source=pc_user) <!-- xhs-note-id:6af993c0000000001802d242 --> | 3步搞定真实感Ai饰品带货视频，小白闭眼抄 | 彩怡电商 | AI 饰品带货视频与展示素材；正文和标签 |
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6a5441800000000015025c82?xsec_token=ABJIYKnp--6J0M72FVzjgej3075vSsaLT8KIdnDGgBPi8=&xsec_source=pc_user) <!-- xhs-note-id:6a5441800000000015025c82 --> | chatcut｜ai视频剪辑正在取代剪印和pr | Ka1o | ChatCut 接入 Codex 的转写、字幕与时间线剪辑；正文为作者介绍 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0c1a42000000002501fe9c?xsec_token=ABbpbhyfRJwN2nZgaXDIA_1tLUuRrYCf4bsRj69AYGCVM=&xsec_source=pc_user) <!-- xhs-note-id:6b0c1a42000000002501fe9c --> | 不用手剪：4 个 AI Skill 让我年更 300 期 | oil欧呦 | AI Skill 辅助视频剪辑；正文仅有标签，细节在视频 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b029edd000000002b01922c?xsec_token=ABIuzZmnD1ijWddZtUUYUN4wRvnMFSn-W4yD4CVGPo8L0=&xsec_source=pc_user) <!-- xhs-note-id:6b029edd000000002b01922c --> | 10分钟快速做爆火Vibe知识视频 | 橘程是个小富婆 | Qwen 制作知识动效视频；正文说明 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0e6460000000002703f1e8?xsec_token=ABoJ0lVRQnKqktpwlagsuSP8TRZdw1BqkgReH2pwCHm8s=&xsec_source=pc_user) <!-- xhs-note-id:6b0e6460000000002703f1e8 --> | 用AI做自媒体茶语视频，真的成功了！ | 不想早起呀 | AI 茶语视频及漫剪；正文标签 |
@@ -103,10 +128,11 @@ pending_count: 7
 
 ## 案例与行业资讯
 
-共 **4** 条。
+共 **5** 条。
 
 | 打开 | 标题 | 作者 | 线索与说明 |
 |---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0c3728000000001f020000?xsec_token=ABbpbhyfRJwN2nZgaXDIA_1s6Q0enKa230Tkk1CZURQi0=&xsec_source=pc_user) <!-- xhs-note-id:6b0c3728000000001f020000 --> | 我们YouTube几十亿播放的AI视频风格 | 纽约第一媒体玩家 | AI 历史短视频风格案例；播放量与生产效率为作者说法 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b07f913000000002501c791?xsec_token=ABGdq7a0WTvsgpPYudwGX6EBhKd4BFXcwuOsRWEo_RfZk=&xsec_source=pc_user) <!-- xhs-note-id:6b07f913000000002501c791 --> | 浙江卫视官宣10部AI综艺 | 财研网AI | AI 综艺资讯；依据标题，节目情况待核实 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b040c7f000000002a00e223?xsec_token=ABb197kWY5EtNu1CvvMkhxUbIR-OlmVSdEPPzn6XbnT2U=&xsec_source=pc_user) <!-- xhs-note-id:6b040c7f000000002a00e223 --> | 看到最后才反应过来是AI带货视频！把产品无缝融入AI剧情里，粉丝越看越上头，转化 | AIGC清风 | AI 剧情带货成片案例；转化效果为作者说法 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6aff08d7000000002a01b456?xsec_token=AB_2RqkNRqdz33K_slwS4h3pjQLmc5TdbVmNEPC1SbRrU=&xsec_source=pc_user) <!-- xhs-note-id:6aff08d7000000002a01b456 --> | 感受一下 Gemini 4 纯代码做视频的效果 | 梭哈_AI | Gemini 纯代码做视频的效果展示；依据标题 |
@@ -123,10 +149,11 @@ pending_count: 7
 
 ## 待核实
 
-共 **7** 条。
+共 **8** 条。
 
 | 打开 | 标题 | 作者 | 线索与说明 |
 |---|---|---|---|
+| [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0fe876000000003201deaa?xsec_token=ABt75BBFhJL2QB-WLRNf2OnheNOVzG74V5KmqELVZEpYY=&xsec_source=pc_user) <!-- xhs-note-id:6b0fe876000000003201deaa --> | Claude将摧毁整个影视行业...... | 小师妹 ｜Kiki | 标题涉及 Claude 和影视行业；正文没有具体内容，视频尚未转写 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b00066c000000001603fd24?xsec_token=AByr24cEHfZL5DcYoC0r6CkQRdahGRIjBT-uUC4cgEATA=&xsec_source=pc_user) <!-- xhs-note-id:6b00066c000000001603fd24 --> | 0 基础 做图文带货｜副业省心小技巧 | 🍋柠檬养乐多 | 正文以 AI 图片为主，仅提到可制作 Live 动图 |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b065835000000002b035a05?xsec_token=AB3TTB7RA12hJynn7vp66XOma5AS9u0Sli7DCAvVzTFAE=&xsec_source=pc_user) <!-- xhs-note-id:6b065835000000002b035a05 --> | 笔记动图带货❗如何高效率制作素材！ | 楠姐创业记录 | 动图素材制作，正文未说明是否使用 AI |
 | [笔记地址](https://www.xiaohongshu.com/user/profile/5faace370000000001007791/6b0004e60000000026026a51?xsec_token=AByr24cEHfZL5DcYoC0r6CkSfTa9e2e4NIjRqgxA4aLLk=&xsec_source=pc_user) <!-- xhs-note-id:6b0004e60000000026026a51 --> | 笔记动图带货🔥高效率制作真实感Live图 | 楠姐创业记录 | Live 动图制作，正文未说明是否使用 AI |
@@ -137,9 +164,9 @@ pending_count: 7
 
 ## 范围与核对说明
 
-- 本次查看最近 **300** 条收藏，并检查更新前的 **752** 条技术清单，以及 2026-10-30、11-05、11-11 和 11-26 的历史采集窗口标题。
+- 本次查看最近 **300** 条收藏，并检查更新前的 **831** 条技术清单；此前还筛查过 2026-10-30、11-05、11-11、11-26 和 12-02 的历史采集窗口标题。
 - 最近窗口与上次窗口已衔接；更早的全部收藏没有完整扫描，因此此专题并非全收藏的完整清单。
-- 本次共核对 **25** 条候选正文或标签，其中 **25** 条可读；历史部分另参考已保存的少量正文。
+- 本次共核对 **39** 条候选详情，其中 **38** 条有可读正文或标签，1 条无可读文字或标签；历史部分另参考以前保存的少量正文。
 - 没有逐一转写视频或识别全部配图；标有“正文仅有标签”或“待核实”的条目，请打开后自行确认内容。
 - 帖文可能介绍收费工具、推广渠道或未经验证的效果；工具可用性和费用以原服务为准。
 - 收藏链接会随平台状态变化；打开失败时，按标题与作者使用站内搜索。
